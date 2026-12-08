@@ -1,0 +1,35 @@
+.grant-support {
+  background: #28292b;
+  color: #fff;
+  padding: clamp(24px, 4vw, 52px) clamp(20px, 5vw, 80px);
+}
+.grant-support__inner {
+  max-width: 1160px;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 48px;
+}
+.grant-support__logos {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.grant-support__logos a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+.grant-support__logos img {
+  display: block;
+  height: auto;
+}
+.grant-support__fund { width: 172px; }
+.grant-support__platform { width: 92px; }
+.grant-support p {
+  flex: 1 1 370px;
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
